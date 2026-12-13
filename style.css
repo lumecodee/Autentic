@@ -1,0 +1,801 @@
+:root {
+
+    --bg: #090909;
+    --bg-secondary: #111111;
+
+    --gold: #c5a059;
+    --gold-light: #e0c184;
+
+    --white: #f5f5f5;
+    --gray: #999999;
+
+    --font-title: 'Oswald', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+
+}
+
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: var(--font-body);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+
+    width: 100%;
+    height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 8%;
+
+    background: rgba(9, 9, 9, 0.96);
+
+    border-bottom: 1px solid #252525;
+
+}
+
+.logo {
+
+    font-family: var(--font-title);
+    font-size: 28px;
+    font-weight: 700;
+
+    color: var(--gold);
+
+    letter-spacing: 2px;
+
+}
+
+.logo span {
+    color: var(--white);
+}
+
+.navbar {
+
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+}
+
+.navbar a {
+
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+.nav-contact {
+
+    border: 1px solid var(--gold);
+
+    padding: 12px 18px;
+
+    color: var(--gold);
+
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+    min-height: 90vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 10%;
+
+    position: relative;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(0,0,0,0.95),
+        rgba(0,0,0,0.55)
+    ),
+    url("imagenes/barberia.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+.hero-content {
+
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+
+}
+
+.subtitle {
+
+    color: var(--gold);
+
+    font-size: 11px;
+    letter-spacing: 4px;
+
+}
+
+.hero h1 {
+
+    font-family: var(--font-title);
+
+    font-size: clamp(65px, 10vw, 125px);
+
+    line-height: 1;
+
+    margin: 25px 0;
+
+    letter-spacing: 4px;
+
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero h2 {
+
+    font-family: var(--font-title);
+
+    font-size: 35px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+
+}
+
+.hero p {
+
+    max-width: 480px;
+
+    color: #c4c4c4;
+
+    line-height: 1.9;
+
+    font-size: 14px;
+
+}
+
+.hero-buttons {
+
+    display: flex;
+    gap: 15px;
+
+    margin-top: 35px;
+
+}
+
+.btn {
+
+    display: inline-block;
+
+    padding: 16px 25px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+
+}
+
+.btn-primary {
+
+    background: var(--gold);
+    color: #080808;
+
+}
+
+.btn-primary:hover {
+
+    background: var(--gold-light);
+    transform: translateY(-4px);
+
+}
+
+.btn-outline {
+
+    border: 1px solid var(--gold);
+    color: var(--gold);
+
+}
+
+.btn-outline:hover {
+
+    background: var(--gold);
+    color: #080808;
+
+}
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-heading {
+
+    text-align: center;
+    margin-bottom: 65px;
+
+}
+
+.section-heading span {
+
+    color: var(--gold);
+
+    font-size: 11px;
+    letter-spacing: 4px;
+
+}
+
+.section-heading h2 {
+
+    font-family: var(--font-title);
+
+    font-size: 42px;
+
+    margin-top: 15px;
+
+    letter-spacing: 2px;
+
+}
+
+.section-heading p {
+
+    color: var(--gray);
+    font-size: 13px;
+    margin-top: 15px;
+
+}
+
+.line {
+
+    width: 65px;
+    height: 2px;
+
+    background: var(--gold);
+
+    margin: 20px auto;
+
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+
+    padding: 110px 10%;
+
+    background: var(--bg-secondary);
+
+}
+
+.about-content {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 80px;
+
+    align-items: center;
+
+}
+
+.about-text h3 {
+
+    font-family: var(--font-title);
+
+    color: var(--gold);
+
+    font-size: 28px;
+
+    margin-bottom: 25px;
+
+}
+
+.about-text p {
+
+    color: var(--gray);
+
+    font-size: 14px;
+
+    line-height: 2;
+
+    margin-bottom: 15px;
+
+}
+
+.about-card {
+
+    min-height: 320px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #393026;
+
+    background:
+    linear-gradient(145deg, #17130e, #090909);
+
+}
+
+.about-card h3 {
+
+    font-family: var(--font-title);
+
+    font-size: 150px;
+
+    line-height: 1;
+
+    color: var(--gold);
+
+}
+
+.about-card span {
+
+    letter-spacing: 6px;
+    font-size: 18px;
+
+}
+
+.about-card p {
+
+    color: var(--gray);
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    margin-top: 20px;
+
+}
+
+
+/* =========================
+   SERVICES
+========================= */
+
+.services {
+
+    padding: 110px 10%;
+
+}
+
+.services-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+.service-card {
+
+    padding: 35px 25px;
+
+    background: var(--bg-secondary);
+
+    border: 1px solid #252525;
+
+    transition: 0.3s;
+
+}
+
+.service-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: var(--gold);
+
+}
+
+.service-number {
+
+    color: var(--gold);
+
+    font-family: var(--font-title);
+
+    font-size: 35px;
+
+    margin-bottom: 25px;
+
+}
+
+.service-card h3 {
+
+    font-family: var(--font-title);
+
+    font-size: 20px;
+
+    margin-bottom: 15px;
+
+}
+
+.service-card p {
+
+    color: var(--gray);
+
+    font-size: 12px;
+
+    line-height: 1.9;
+
+}
+
+
+/* =========================
+   BRAND MESSAGE
+========================= */
+
+.brand-message {
+
+    padding: 110px 20px;
+
+    text-align: center;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.85),
+        rgba(0,0,0,0.85)
+    ),
+    url("imagenes/barberia.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    border-top: 1px solid #30291e;
+    border-bottom: 1px solid #30291e;
+
+}
+
+.brand-message span {
+
+    color: var(--gold);
+
+    letter-spacing: 5px;
+
+    font-size: 11px;
+
+}
+
+.brand-message h2 {
+
+    font-family: var(--font-title);
+
+    font-size: clamp(45px, 7vw, 80px);
+
+    margin-top: 25px;
+
+    letter-spacing: 4px;
+
+}
+
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery {
+
+    padding: 110px 10%;
+
+    background: var(--bg-secondary);
+
+}
+
+.gallery-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+}
+
+.gallery-item {
+
+    height: 350px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    padding: 25px;
+
+    background-size: cover;
+    background-position: center;
+
+    border: 1px solid #333;
+
+    transition: 0.3s;
+
+}
+
+.gallery-item:hover {
+
+    transform: scale(1.02);
+
+    border-color: var(--gold);
+
+}
+
+.gallery-item span {
+
+    font-family: var(--font-title);
+
+    font-size: 25px;
+
+    letter-spacing: 3px;
+
+    color: var(--white);
+
+}
+
+.gallery-one {
+
+    background-image:
+    linear-gradient(transparent, #000),
+    url("imagenes/corte1.jpg");
+
+}
+
+.gallery-two {
+
+    background-image:
+    linear-gradient(transparent, #000),
+    url("imagenes/corte2.jpg");
+
+}
+
+.gallery-three {
+
+    background-image:
+    linear-gradient(transparent, #000),
+    url("imagenes/corte3.jpg");
+
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+
+    padding: 110px 10%;
+
+}
+
+.contact-content {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 40px;
+
+    border: 1px solid #393026;
+
+    background: var(--bg-secondary);
+
+}
+
+.contact-info h3 {
+
+    font-family: var(--font-title);
+
+    color: var(--gold);
+
+    font-size: 30px;
+
+    margin-bottom: 20px;
+
+}
+
+.contact-info p {
+
+    color: var(--gray);
+
+    font-size: 13px;
+
+    margin: 12px 0;
+
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+
+    padding: 45px 20px;
+
+    text-align: center;
+
+    background: #050505;
+
+    border-top: 1px solid #252525;
+
+}
+
+.footer-logo {
+
+    font-family: var(--font-title);
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    color: var(--gold);
+
+}
+
+.footer p {
+
+    color: var(--gray);
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    margin: 15px 0;
+
+}
+
+.footer span {
+
+    color: #666;
+
+    font-size: 10px;
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 0 5%;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .header {
+
+        height: auto;
+
+        padding: 20px;
+
+        flex-direction: column;
+
+        gap: 20px;
+
+    }
+
+    .navbar {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+
+    }
+
+    .navbar a {
+        font-size: 10px;
+    }
+
+    .hero {
+
+        min-height: 80vh;
+
+        padding: 70px 7%;
+
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .contact-content {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 30px;
+
+    }
+
+}
+```
